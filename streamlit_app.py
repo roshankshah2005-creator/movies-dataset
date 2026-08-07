@@ -3,6 +3,17 @@ import streamlit as st
 
 # Show the page title and description.
 st.set_page_config(page_title="Movies dataset", page_icon="🎬")
+
+# Hide Streamlit header, menu, and footer (removes top github share and options)
+hide_streamlit_style = """
+    <style>
+    #MainMenu {visibility: hidden;}
+    header {visibility: hidden;}
+    footer {visibility: hidden;}
+    </style>
+    """
+st.markdown(hide_streamlit_style, unsafe_allow_html=True)
+
 st.title("🎬 Movies dataset")
 st.write(
     """
@@ -48,7 +59,5 @@ st.dataframe(
     column_config={"year": st.column_config.TextColumn("Year")},
 )
 
-# Display the data as a native Streamlit line chart (no Altair required)
-# Note: Streamlit's native st.line_chart automatically uses its built-in theme colors
-# or you can pass data directly.
+# Display the data as a native Streamlit line chart
 st.line_chart(df_reshaped, height=320)
