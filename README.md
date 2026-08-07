@@ -19,8 +19,8 @@ This Streamlit application provides an interactive platform to analyze and visua
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repository-url>
-    cd <repository-directory>
+    git clone (https://github.com/roshankshah2005-creator)
+    cd (https://github.com/roshankshah2005-creator/movies-dataset-1)
     ```
 
 2.  **Install dependencies:**
